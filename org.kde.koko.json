@@ -56,6 +56,10 @@
                 "-DBUILD_WITH_QT6=ON",
                 "-DCMAKE_BUILD_TYPE=RelWithDebInfo"
             ],
+            "post-install": [
+                "mkdir /app/share/licenses/$FLATPAK_ID/kquickimageeditor/",
+                "cp -rv LICENSES/* /app/share/licenses/$FLATPAK_ID/kquickimageeditor/"
+            ],
             "sources": [
                 {
                     "type": "archive",
@@ -73,6 +77,10 @@
         {
             "name": "kirigami-app-components",
             "buildsystem": "cmake-ninja",
+            "post-install": [
+                "mkdir /app/share/licenses/$FLATPAK_ID/kirigami-app-components/",
+                "cp -rv LICENSES/* /app/share/licenses/$FLATPAK_ID/kirigami-app-components/"
+            ],
             "sources": [
                 {
                     "type": "archive",
@@ -90,6 +98,10 @@
         {
             "name": "koko",
             "buildsystem": "cmake-ninja",
+            "post-install": [
+                "mkdir /app/share/licenses/$FLATPAK_ID/koko/",
+                "cp -rv LICENSES/* /app/share/licenses/$FLATPAK_ID/koko/"
+            ],
             "sources": [
                 {
                     "type": "archive",
